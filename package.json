@@ -15,11 +15,11 @@
     "nuxt": "^4.7.1",
     "tailwindcss": "^4.3.5",
     "vue": "^3.5.47",
-    "vue-router": "^5.7.1"
+    "vue-router": "^5.7.2"
   },
   "devDependencies": {
     "@nuxt/devtools": "^4.3.0",
-    "prettier": "^3.10.2",
+    "prettier": "^3.10.3",
     "prettier-plugin-tailwindcss": "^0.8.1"
   }
 }
